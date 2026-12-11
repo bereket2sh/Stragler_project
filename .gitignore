@@ -1,0 +1,9 @@
+# created when the project is run; not part of the repository
+straggleranalysis/
+synth_out/
+test_out/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
